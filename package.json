@@ -1,0 +1,67 @@
+{
+  "name": "dsh-anime-whale",
+  "version": "2.0.0",
+  "description": "A hand-drawn whale pet on the composer edge: gentle water ripples, click-to-feed fish, open-mouth catches and token-earned fish-food stock.",
+  "license": "MIT",
+  "author": "MUHAO0908",
+  "homepage": "https://github.com/MUHAO0908/dsh-anime-whale#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MUHAO0908/dsh-anime-whale.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MUHAO0908/dsh-anime-whale/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "assets/icon-180.png",
+    "assets/screenshots",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "index.js",
+    "locale",
+    "package.json",
+    "screenshots.json"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-anime-whale",
+    "anime",
+    "whale",
+    "pet",
+    "canvas",
+    "desktop-pet",
+    "feed"
+  ],
+  "scripts": {
+    "build": "node build-client.mjs",
+    "test": "node tools/test-hero-gate.cjs && node tools/test-physics.cjs && node tools/test-feed-controls.cjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

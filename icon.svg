@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">Whale in the Chat Box</title>
+  <desc id="desc">A white leaping whale and a rising fish on a periwinkle-blue app tile.</desc>
+  <defs>
+    <linearGradient id="tile" x1="18" y1="8" x2="158" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3f65bd"/>
+      <stop offset=".52" stop-color="#6d90e5"/>
+      <stop offset="1" stop-color="#b8d2ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".28" cy=".18" r=".82">
+      <stop stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".62" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#132965" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect width="180" height="180" rx="42" fill="url(#tile)"/>
+  <rect width="180" height="180" rx="42" fill="url(#glow)"/>
+  <path d="M17 140c21-6 31-2 48 1s34 7 50 1 29-4 48 2v25H17z" fill="#eaf5ff" opacity=".24"/>
+  <path d="M22 137c22-7 35-2 52 1s35 5 50 0 25-4 36 0" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#fff" filter="url(#shadow)">
+    <path d="M31 112c20-2 33-12 46-26 17-17 37-22 55-13 13 7 20 18 23 32-11-4-20-2-30 3-20 11-46 12-67 4-9-4-18-4-27 0z"/>
+    <path d="M126 58c3-14-2-27-13-38 14 1 25 8 31 21 7-7 11-15 13-26 10 12 11 27 3 41-10 18-26 27-45 30 9-9 13-18 14-28z" opacity=".9"/>
+  </g>
+  <circle cx="72" cy="95" r="5.6" fill="#3557af"/>
+  <path d="M53 131c15 5 29 5 43 1" fill="none" stroke="#fff" stroke-opacity=".72" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(111 34) rotate(24)">
+    <path d="M0 0c10-2 16 4 18 11-6-2-11-1-16 2-9 2-17 0-22-4 8 1 15-2 20-9z" fill="#ffd889"/>
+    <path d="M-17 9-27 1l1 13z" fill="#f3ad48"/>
+    <circle cx="9" cy="5" r="2" fill="#253966"/>
+  </g>
+  <g fill="#fff" fill-opacity=".76">
+    <circle cx="38" cy="71" r="4"/><circle cx="48" cy="53" r="2.4"/><circle cx="146" cy="106" r="3.2"/>
+  </g>
+</svg>
