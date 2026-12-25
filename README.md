@@ -38,6 +38,10 @@
 | --- | --- |
 | ![水面常驻微波](assets/screenshots/02-waterline-ripples.png) | ![多条鱼与多只鲸鱼](assets/screenshots/03-multiple-fish.png) |
 
+实机界面（DSH 0.3.0-rc.5，已裁去侧栏中的私人会话）：输入框上沿的常驻水波与右上角的原生风格小鱼按钮。
+
+![实机界面：水面微波与小鱼库存按钮](assets/screenshots/04-native-feed-button.png)
+
 ---
 
 ## English
