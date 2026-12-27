@@ -2,7 +2,7 @@
   <img src="assets/icon-180.png" width="132" height="132" alt="对话框鲸鱼宠物图标" />
   <h1>对话框鲸鱼宠物</h1>
   <p><strong>Whale in the Chat Box</strong> · 一只住在输入框上沿的手绘鲸鱼宠物</p>
-  <p><code>dsh-anime-whale</code> · v2.0.0 · DSH Bundle · MIT</p>
+  <p><code>dsh-anime-whale</code> · v2.0.1 · DSH Bundle · MIT</p>
 </div>
 
 ![鲸鱼跃出水面，张口接住小鱼](assets/screenshots/01-leap-and-catch.png)
@@ -30,7 +30,7 @@
 3. 看水面微波，然后点击输入框右上角的**小鱼按钮**；可连续点击。鱼按钮上方的数字是当前鱼食库存，下方细线是本轮 Token 进度。
 4. 想调整鲸鱼体型：打开 `设置 → 鲸鱼动画`，或展开左侧鲸鱼动画条目的滑杆。
 
-> 兼容的 DSH 版本范围为 `^0.3.0-rc.5`；完整用法、隐私说明与已知边界见本页下文及「已知边界」。
+> 兼容的 DSH 版本范围为 `^0.3.0-rc.5 || ^0.4.0-rc.1`；完整用法、隐私说明与已知边界见本页下文及「已知边界」。
 
 ### 更多截图
 
@@ -64,14 +64,14 @@
 
 Install **Whale in the Chat Box** from dsh-market (package: `dsh-anime-whale`), enable it, and open a new empty chat. Click the small fish icon at the top right of the composer to feed the whale; click repeatedly to feed a shoal. All four usage buckets count toward fish food. There is no audio.
 
-Compatibility: DSH `^0.3.0-rc.5`.
+Compatibility: DSH `^0.3.0-rc.5 || ^0.4.0-rc.1`.
 
 ---
 
 ## 发布与素材 / Publishing & artwork
 
 - **Market display name / 市场名称**: 对话框鲸鱼宠物 (English: Whale in the Chat Box)
-- **Package / 包名**: `dsh-anime-whale` · v2.0.0 · public
+- **Package / 包名**: `dsh-anime-whale` · v2.0.1 · public
 - **dsh-market category**: `fun`
 - **Icon**: [assets/icon-180.png](assets/icon-180.png) (180×180 RGBA PNG); monochrome vector inside DSH uses the same original mark.
 - **Screenshots**: [screenshots.json](screenshots.json) declares three 1321×821 real-render captures: catch, idle ripples, concurrent feeding.
@@ -99,6 +99,6 @@ Regression suites cover: blank-only injection; proportions and both leap directi
 
 - 仅在空白新对话显示，不提供音频；喂食必须由你点击，不自动循环。 / Blank chats only, no audio, strictly click-triggered feeding.
 - Token 由 DSH 提供方用量事件计量；没有用量上报的会话不会凭空产生鱼食。 / Requires provider-reported usage events.
-- 由本地 DSH 0.3.0-rc.5 实际界面验证；未来主版本若更换客户端插槽，可能需要适配。 / Built against DSH `^0.3.0-rc.5`.
+- 由本地 DSH 0.3.0-rc.5 与 0.4.0-rc.1 实际界面验证；未来主版本若更换客户端插槽，可能需要适配。 / Verified on DSH 0.3.0-rc.5 and 0.4.0-rc.1.
 
 MIT © 2026 MUHAO0908

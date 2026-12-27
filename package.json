@@ -1,6 +1,6 @@
 {
   "name": "dsh-anime-whale",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "A hand-drawn whale pet on the composer edge: gentle water ripples, click-to-feed fish, open-mouth catches and token-earned fish-food stock.",
   "license": "MIT",
   "author": "MUHAO0908",
@@ -15,7 +15,7 @@
   "type": "module",
   "main": "index.js",
   "engines": {
-    "dsh": "^0.3.0-rc.5"
+    "dsh": "^0.3.0-rc.5 || ^0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",
